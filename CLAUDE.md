@@ -20,8 +20,8 @@ oferta encolhendo, patamar de preço). São perguntas diferentes.
 ## 🛰️ Convenções herdadas da frota
 
 > **Manual completo da frota** (repo público):
-> https://github.com/matheuscllm-lgtm/scanners-commons — cópia-mestra local
-> (PC do operador): `C:\Users\mathe\scanners-commons\`.
+> https://github.com/matheus-tcg/scanners-commons — cópia-mestra local
+> (PC do operador): `C:\Users\mathe\tcg\scanners-commons\`.
 
 Este repo **não é scanner de arbitragem**, então **NÃO se aplicam aqui**:
 margem bruta 30%, NM-only e o piso de relevância R$50 (~US$10). Não há
@@ -65,7 +65,7 @@ recomendado.
 **Dia a dia (PC do operador, PowerShell):**
 
 ```powershell
-cd C:\Users\mathe\pokemon-longterm-outlook
+cd C:\Users\mathe\tcg\pokemon-longterm-outlook
 .venv\Scripts\python.exe run_outlook.py                # SV + SWSH + ME, top 50
 .venv\Scripts\python.exe run_outlook.py --trend        # + tendência REAL (histórico tcgcsv)
 .venv\Scripts\python.exe run_outlook.py --top 30 --min-price 20
@@ -350,7 +350,7 @@ Double Holo, nota 0-100 (50=neutro), avaliando os DADOS premium do Double Holo
 **productId do TCGPlayer** (`tcg_product_id` == `card_id`) — join determinístico,
 sem casar por nome. **NÃO entra no score** de longo prazo (continua 4×25=100); é
 coluna à parte. Carta sem dado Double Holo mostra "—". O JSON vem do DOM-scraper
-(`~/doubleholo-scraper/`, no PC do operador), que lê a sessão premium logada sem
+(`~/tcg/doubleholo-scraper/`, no PC do operador), que lê a sessão premium logada sem
 tocar no token.
 
 ## Onde está mais barata em NM inglês (`run_availability.py`)
@@ -367,7 +367,7 @@ plataforma. Flags: `--top` (default 25), `--eras` (default SV+SWSH+ME),
 - **CardTrader** → **preço REAL ao vivo** via API oficial (menor oferta EN+NM
   não-graded PLAUSÍVEL) + link direto da carta. Token `CT_JWT` da **env var**
   (qualquer ambiente, inclusive nuvem) ou do `.env` do repo
-  `card-trader-scanner` (PC: `C:\Users\mathe\card-trader-scanner\.env`);
+  `card-trader-scanner` (PC: `C:\Users\mathe\tcg\card-trader-scanner\.env`);
   **nunca é logado/impresso** (sanitização de BOM/zero-width inclusa).
   Robustez do match: blueprint desambiguado pelo NOME além do número;
   nomes de set divergentes têm override explícito (ex.: "Scarlet & Violet

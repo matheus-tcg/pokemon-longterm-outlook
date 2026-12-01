@@ -153,7 +153,7 @@ capital é 100% do operador, e a ferramenta não tem coluna "COMPRAR" de propós
 **Claude Code com o repo aberto** (caso comum): rode direto, como acima.
 
 **Cowork, ou qualquer sessão sem o repo**: clone antes —
-`matheuscllm-lgtm/pokemon-longterm-outlook` — e instale as dependências
+`matheus-tcg/pokemon-longterm-outlook` — e instale as dependências
 (`requests`, `py7zr` se for usar tendência). Nenhuma chave de API é necessária
 pro ranking: a fonte default (`tcgcsv`, dump diário do TCGPlayer) é pública.
 `POKEMONTCG_API_KEY` só acelera a fonte alternativa.

@@ -43,7 +43,7 @@ import requests
 from .sets import strip_era_prefix
 
 CT_BASE = "https://api.cardtrader.com/api/v2"
-CT_ENV_PATH = Path(r"C:\Users\mathe\card-trader-scanner\.env")
+CT_ENV_PATH = Path(r"C:\Users\mathe\tcg\card-trader-scanner\.env")
 CT_POKEMON_GAME_ID = 5
 CT_RETRIES = 3
 REQUEST_DELAY_S = 0.55
