@@ -533,3 +533,10 @@ Python 3.11 a cada push na `main` e em todo PR.
     cópia, sincronize a outra**.
   - `.claude/commands/auto.md` — comando `/auto` (agente master autônomo da
     frota, sincronizado do `scanners-commons`).
+
+
+## Autonomia do Claude (operador, 30/11/2026)
+
+**Clique final:** quando o Claude não puder concluir uma ação sozinho, ele prepara tudo e preenche os dados necessários, deixando só o clique final de confirmação para o operador, que é a decisão final.
+
+**PR e merge:** abrir PR e fazer merge estão autorizados sem pedir, desde que o teste passe e a varredura de dados sensíveis esteja limpa. Parar e perguntar só se achar dado de paciente, chave ou token, se o teste falhar, ou se a mudança apagar arquivo importante.
